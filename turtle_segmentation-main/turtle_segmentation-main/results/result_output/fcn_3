@@ -1,0 +1,14 @@
+Using GPU device: cuda
+Start time: 20:37:11
+Epoch 0/99
+----------
+Time elapsed 0m 47s
+Train Loss: 0.40, IoU: 0.3069
+Time elapsed 0m 56s
+Valid Loss: 0.20, IoU: 0.4064
+Optimizer learning rate : 0.0100000
+
+Epoch 1/99
+----------
+Time elapsed 1m 40s
+Train Loss: 0.30, IoU: 0.3700

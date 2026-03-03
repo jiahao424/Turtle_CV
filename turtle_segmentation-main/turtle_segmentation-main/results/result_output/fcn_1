@@ -1,0 +1,804 @@
+Using GPU device: cuda
+Start time: 13:27:29
+Epoch 0/99
+----------
+Time elapsed 0m 51s
+Train Loss: 0.34, IoU: 0.3464
+Time elapsed 1m 0s
+Valid Loss: 0.19, IoU: 0.4175
+Optimizer learning rate : 0.1000000
+
+Epoch 1/99
+----------
+Time elapsed 1m 45s
+Train Loss: 0.27, IoU: 0.4089
+Time elapsed 1m 54s
+Valid Loss: 0.19, IoU: 0.4448
+Optimizer learning rate : 0.1000000
+
+Epoch 2/99
+----------
+Time elapsed 2m 40s
+Train Loss: 0.25, IoU: 0.4313
+Time elapsed 2m 49s
+Valid Loss: 0.19, IoU: 0.4639
+Optimizer learning rate : 0.1000000
+
+Epoch 3/99
+----------
+Time elapsed 3m 34s
+Train Loss: 0.24, IoU: 0.4449
+Time elapsed 3m 44s
+Valid Loss: 0.18, IoU: 0.4593
+Optimizer learning rate : 0.1000000
+
+Epoch 4/99
+----------
+Time elapsed 4m 28s
+Train Loss: 0.23, IoU: 0.4549
+Time elapsed 4m 38s
+Valid Loss: 0.15, IoU: 0.5285
+Optimizer learning rate : 0.1000000
+
+Epoch 5/99
+----------
+Time elapsed 5m 23s
+Train Loss: 0.23, IoU: 0.4591
+Time elapsed 5m 32s
+Valid Loss: 0.20, IoU: 0.4288
+Optimizer learning rate : 0.1000000
+
+Epoch 6/99
+----------
+Time elapsed 6m 16s
+Train Loss: 0.22, IoU: 0.4752
+Time elapsed 6m 25s
+Valid Loss: 0.17, IoU: 0.4925
+Optimizer learning rate : 0.1000000
+
+Epoch 7/99
+----------
+Time elapsed 7m 10s
+Train Loss: 0.22, IoU: 0.4746
+Time elapsed 7m 19s
+Valid Loss: 0.19, IoU: 0.4647
+Optimizer learning rate : 0.1000000
+
+Epoch 8/99
+----------
+Time elapsed 8m 4s
+Train Loss: 0.21, IoU: 0.4854
+Time elapsed 8m 12s
+Valid Loss: 0.23, IoU: 0.4489
+Optimizer learning rate : 0.1000000
+
+Epoch 9/99
+----------
+Time elapsed 8m 57s
+Train Loss: 0.21, IoU: 0.4891
+Time elapsed 9m 7s
+Valid Loss: 0.15, IoU: 0.5240
+Optimizer learning rate : 0.0100000
+
+Epoch 10/99
+----------
+Time elapsed 9m 51s
+Train Loss: 0.18, IoU: 0.5251
+Time elapsed 10m 1s
+Valid Loss: 0.17, IoU: 0.5062
+Optimizer learning rate : 0.0100000
+
+Epoch 11/99
+----------
+Time elapsed 10m 46s
+Train Loss: 0.16, IoU: 0.5526
+Time elapsed 10m 55s
+Valid Loss: 0.17, IoU: 0.5108
+Optimizer learning rate : 0.0100000
+
+Epoch 12/99
+----------
+Time elapsed 11m 39s
+Train Loss: 0.15, IoU: 0.5712
+Time elapsed 11m 49s
+Valid Loss: 0.16, IoU: 0.5166
+Optimizer learning rate : 0.0100000
+
+Epoch 13/99
+----------
+Time elapsed 12m 32s
+Train Loss: 0.14, IoU: 0.5811
+Time elapsed 12m 41s
+Valid Loss: 0.17, IoU: 0.5116
+Optimizer learning rate : 0.0100000
+
+Epoch 14/99
+----------
+Time elapsed 13m 26s
+Train Loss: 0.14, IoU: 0.5962
+Time elapsed 13m 36s
+Valid Loss: 0.17, IoU: 0.5103
+Optimizer learning rate : 0.0100000
+
+Epoch 15/99
+----------
+Time elapsed 14m 21s
+Train Loss: 0.13, IoU: 0.6090
+Time elapsed 14m 31s
+Valid Loss: 0.21, IoU: 0.4829
+Optimizer learning rate : 0.0100000
+
+Epoch 16/99
+----------
+Time elapsed 15m 14s
+Train Loss: 0.12, IoU: 0.6215
+Time elapsed 15m 23s
+Valid Loss: 0.17, IoU: 0.5184
+Optimizer learning rate : 0.0100000
+
+Epoch 17/99
+----------
+Time elapsed 16m 9s
+Train Loss: 0.12, IoU: 0.6325
+Time elapsed 16m 18s
+Valid Loss: 0.18, IoU: 0.5146
+Optimizer learning rate : 0.0100000
+
+Epoch 18/99
+----------
+Time elapsed 17m 3s
+Train Loss: 0.12, IoU: 0.6439
+Time elapsed 17m 12s
+Valid Loss: 0.19, IoU: 0.5126
+Optimizer learning rate : 0.0100000
+
+Epoch 19/99
+----------
+Time elapsed 17m 57s
+Train Loss: 0.11, IoU: 0.6567
+Time elapsed 18m 6s
+Valid Loss: 0.20, IoU: 0.5012
+Optimizer learning rate : 0.0010000
+
+Epoch 20/99
+----------
+Time elapsed 18m 51s
+Train Loss: 0.10, IoU: 0.6773
+Time elapsed 19m 0s
+Valid Loss: 0.20, IoU: 0.5077
+Optimizer learning rate : 0.0010000
+
+Epoch 21/99
+----------
+Time elapsed 19m 46s
+Train Loss: 0.10, IoU: 0.6835
+Time elapsed 19m 55s
+Valid Loss: 0.20, IoU: 0.5083
+Optimizer learning rate : 0.0010000
+
+Epoch 22/99
+----------
+Time elapsed 20m 40s
+Train Loss: 0.10, IoU: 0.6863
+Time elapsed 20m 49s
+Valid Loss: 0.19, IoU: 0.5127
+Optimizer learning rate : 0.0010000
+
+Epoch 23/99
+----------
+Time elapsed 21m 35s
+Train Loss: 0.10, IoU: 0.6892
+Time elapsed 21m 43s
+Valid Loss: 0.19, IoU: 0.5114
+Optimizer learning rate : 0.0010000
+
+Epoch 24/99
+----------
+Time elapsed 22m 29s
+Train Loss: 0.10, IoU: 0.6912
+Time elapsed 22m 37s
+Valid Loss: 0.20, IoU: 0.5091
+Optimizer learning rate : 0.0010000
+
+Epoch 25/99
+----------
+Time elapsed 23m 22s
+Train Loss: 0.10, IoU: 0.6920
+Time elapsed 23m 31s
+Valid Loss: 0.20, IoU: 0.5075
+Optimizer learning rate : 0.0010000
+
+Epoch 26/99
+----------
+Time elapsed 24m 17s
+Train Loss: 0.10, IoU: 0.6959
+Time elapsed 24m 26s
+Valid Loss: 0.20, IoU: 0.5032
+Optimizer learning rate : 0.0010000
+
+Epoch 27/99
+----------
+Time elapsed 25m 10s
+Train Loss: 0.10, IoU: 0.6962
+Time elapsed 25m 19s
+Valid Loss: 0.20, IoU: 0.5072
+Optimizer learning rate : 0.0010000
+
+Epoch 28/99
+----------
+Time elapsed 26m 4s
+Train Loss: 0.10, IoU: 0.6986
+Time elapsed 26m 13s
+Valid Loss: 0.20, IoU: 0.5098
+Optimizer learning rate : 0.0010000
+
+Epoch 29/99
+----------
+Time elapsed 26m 57s
+Train Loss: 0.09, IoU: 0.7020
+Time elapsed 27m 7s
+Valid Loss: 0.20, IoU: 0.5069
+Optimizer learning rate : 0.0001000
+
+Epoch 30/99
+----------
+Time elapsed 27m 51s
+Train Loss: 0.09, IoU: 0.7056
+Time elapsed 28m 1s
+Valid Loss: 0.21, IoU: 0.5051
+Optimizer learning rate : 0.0001000
+
+Epoch 31/99
+----------
+Time elapsed 28m 46s
+Train Loss: 0.09, IoU: 0.7046
+Time elapsed 28m 56s
+Valid Loss: 0.20, IoU: 0.5064
+Optimizer learning rate : 0.0001000
+
+Epoch 32/99
+----------
+Time elapsed 29m 41s
+Train Loss: 0.09, IoU: 0.7066
+Time elapsed 29m 50s
+Valid Loss: 0.20, IoU: 0.5076
+Optimizer learning rate : 0.0001000
+
+Epoch 33/99
+----------
+Time elapsed 30m 36s
+Train Loss: 0.09, IoU: 0.7073
+Time elapsed 30m 45s
+Valid Loss: 0.20, IoU: 0.5076
+Optimizer learning rate : 0.0001000
+
+Epoch 34/99
+----------
+Time elapsed 31m 31s
+Train Loss: 0.09, IoU: 0.7042
+Time elapsed 31m 40s
+Valid Loss: 0.20, IoU: 0.5074
+Optimizer learning rate : 0.0001000
+
+Epoch 35/99
+----------
+Time elapsed 32m 25s
+Train Loss: 0.09, IoU: 0.7049
+Time elapsed 32m 34s
+Valid Loss: 0.20, IoU: 0.5060
+Optimizer learning rate : 0.0001000
+
+Epoch 36/99
+----------
+Time elapsed 33m 20s
+Train Loss: 0.09, IoU: 0.7067
+Time elapsed 33m 29s
+Valid Loss: 0.21, IoU: 0.5040
+Optimizer learning rate : 0.0001000
+
+Epoch 37/99
+----------
+Time elapsed 34m 15s
+Train Loss: 0.09, IoU: 0.7065
+Time elapsed 34m 24s
+Valid Loss: 0.20, IoU: 0.5114
+Optimizer learning rate : 0.0001000
+
+Epoch 38/99
+----------
+Time elapsed 35m 9s
+Train Loss: 0.09, IoU: 0.7063
+Time elapsed 35m 18s
+Valid Loss: 0.20, IoU: 0.5058
+Optimizer learning rate : 0.0001000
+
+Epoch 39/99
+----------
+Time elapsed 36m 2s
+Train Loss: 0.09, IoU: 0.7104
+Time elapsed 36m 11s
+Valid Loss: 0.20, IoU: 0.5059
+Optimizer learning rate : 0.0000100
+
+Epoch 40/99
+----------
+Time elapsed 36m 56s
+Train Loss: 0.09, IoU: 0.7092
+Time elapsed 37m 5s
+Valid Loss: 0.20, IoU: 0.5071
+Optimizer learning rate : 0.0000100
+
+Epoch 41/99
+----------
+Time elapsed 37m 51s
+Train Loss: 0.09, IoU: 0.7060
+Time elapsed 38m 0s
+Valid Loss: 0.20, IoU: 0.5100
+Optimizer learning rate : 0.0000100
+
+Epoch 42/99
+----------
+Time elapsed 38m 45s
+Train Loss: 0.09, IoU: 0.7090
+Time elapsed 38m 54s
+Valid Loss: 0.20, IoU: 0.5063
+Optimizer learning rate : 0.0000100
+
+Epoch 43/99
+----------
+Time elapsed 39m 39s
+Train Loss: 0.09, IoU: 0.7089
+Time elapsed 39m 49s
+Valid Loss: 0.20, IoU: 0.5053
+Optimizer learning rate : 0.0000100
+
+Epoch 44/99
+----------
+Time elapsed 40m 35s
+Train Loss: 0.09, IoU: 0.7075
+Time elapsed 40m 43s
+Valid Loss: 0.20, IoU: 0.5115
+Optimizer learning rate : 0.0000100
+
+Epoch 45/99
+----------
+Time elapsed 41m 29s
+Train Loss: 0.09, IoU: 0.7085
+Time elapsed 41m 37s
+Valid Loss: 0.21, IoU: 0.5045
+Optimizer learning rate : 0.0000100
+
+Epoch 46/99
+----------
+Time elapsed 42m 23s
+Train Loss: 0.09, IoU: 0.7078
+Time elapsed 42m 32s
+Valid Loss: 0.21, IoU: 0.5062
+Optimizer learning rate : 0.0000100
+
+Epoch 47/99
+----------
+Time elapsed 43m 17s
+Train Loss: 0.09, IoU: 0.7079
+Time elapsed 43m 26s
+Valid Loss: 0.21, IoU: 0.5052
+Optimizer learning rate : 0.0000100
+
+Epoch 48/99
+----------
+Time elapsed 44m 12s
+Train Loss: 0.09, IoU: 0.7098
+Time elapsed 44m 21s
+Valid Loss: 0.21, IoU: 0.5059
+Optimizer learning rate : 0.0000100
+
+Epoch 49/99
+----------
+Time elapsed 45m 6s
+Train Loss: 0.09, IoU: 0.7096
+Time elapsed 45m 15s
+Valid Loss: 0.21, IoU: 0.5060
+Optimizer learning rate : 0.0000010
+
+Epoch 50/99
+----------
+Time elapsed 45m 60s
+Train Loss: 0.09, IoU: 0.7063
+Time elapsed 46m 9s
+Valid Loss: 0.21, IoU: 0.5049
+Optimizer learning rate : 0.0000010
+
+Epoch 51/99
+----------
+Time elapsed 46m 54s
+Train Loss: 0.09, IoU: 0.7070
+Time elapsed 47m 3s
+Valid Loss: 0.20, IoU: 0.5072
+Optimizer learning rate : 0.0000010
+
+Epoch 52/99
+----------
+Time elapsed 47m 48s
+Train Loss: 0.09, IoU: 0.7081
+Time elapsed 47m 57s
+Valid Loss: 0.20, IoU: 0.5107
+Optimizer learning rate : 0.0000010
+
+Epoch 53/99
+----------
+Time elapsed 48m 42s
+Train Loss: 0.09, IoU: 0.7087
+Time elapsed 48m 52s
+Valid Loss: 0.21, IoU: 0.5048
+Optimizer learning rate : 0.0000010
+
+Epoch 54/99
+----------
+Time elapsed 49m 36s
+Train Loss: 0.09, IoU: 0.7071
+Time elapsed 49m 45s
+Valid Loss: 0.20, IoU: 0.5119
+Optimizer learning rate : 0.0000010
+
+Epoch 55/99
+----------
+Time elapsed 50m 29s
+Train Loss: 0.09, IoU: 0.7085
+Time elapsed 50m 39s
+Valid Loss: 0.21, IoU: 0.5030
+Optimizer learning rate : 0.0000010
+
+Epoch 56/99
+----------
+Time elapsed 51m 24s
+Train Loss: 0.09, IoU: 0.7074
+Time elapsed 51m 33s
+Valid Loss: 0.21, IoU: 0.5055
+Optimizer learning rate : 0.0000010
+
+Epoch 57/99
+----------
+Time elapsed 52m 18s
+Train Loss: 0.09, IoU: 0.7058
+Time elapsed 52m 27s
+Valid Loss: 0.20, IoU: 0.5113
+Optimizer learning rate : 0.0000010
+
+Epoch 58/99
+----------
+Time elapsed 53m 11s
+Train Loss: 0.09, IoU: 0.7085
+Time elapsed 53m 20s
+Valid Loss: 0.21, IoU: 0.5040
+Optimizer learning rate : 0.0000010
+
+Epoch 59/99
+----------
+Time elapsed 54m 5s
+Train Loss: 0.09, IoU: 0.7096
+Time elapsed 54m 14s
+Valid Loss: 0.21, IoU: 0.5018
+Optimizer learning rate : 0.0000001
+
+Epoch 60/99
+----------
+Time elapsed 54m 60s
+Train Loss: 0.09, IoU: 0.7073
+Time elapsed 55m 9s
+Valid Loss: 0.20, IoU: 0.5080
+Optimizer learning rate : 0.0000001
+
+Epoch 61/99
+----------
+Time elapsed 55m 53s
+Train Loss: 0.09, IoU: 0.7089
+Time elapsed 56m 3s
+Valid Loss: 0.21, IoU: 0.5034
+Optimizer learning rate : 0.0000001
+
+Epoch 62/99
+----------
+Time elapsed 56m 48s
+Train Loss: 0.09, IoU: 0.7069
+Time elapsed 56m 57s
+Valid Loss: 0.21, IoU: 0.5044
+Optimizer learning rate : 0.0000001
+
+Epoch 63/99
+----------
+Time elapsed 57m 42s
+Train Loss: 0.09, IoU: 0.7086
+Time elapsed 57m 51s
+Valid Loss: 0.20, IoU: 0.5079
+Optimizer learning rate : 0.0000001
+
+Epoch 64/99
+----------
+Time elapsed 58m 36s
+Train Loss: 0.09, IoU: 0.7061
+Time elapsed 58m 45s
+Valid Loss: 0.21, IoU: 0.5051
+Optimizer learning rate : 0.0000001
+
+Epoch 65/99
+----------
+Time elapsed 59m 31s
+Train Loss: 0.09, IoU: 0.7111
+Time elapsed 59m 39s
+Valid Loss: 0.21, IoU: 0.5016
+Optimizer learning rate : 0.0000001
+
+Epoch 66/99
+----------
+Time elapsed 60m 24s
+Train Loss: 0.09, IoU: 0.7084
+Time elapsed 60m 33s
+Valid Loss: 0.20, IoU: 0.5093
+Optimizer learning rate : 0.0000001
+
+Epoch 67/99
+----------
+Time elapsed 61m 16s
+Train Loss: 0.09, IoU: 0.7116
+Time elapsed 61m 26s
+Valid Loss: 0.21, IoU: 0.5036
+Optimizer learning rate : 0.0000001
+
+Epoch 68/99
+----------
+Time elapsed 62m 11s
+Train Loss: 0.09, IoU: 0.7082
+Time elapsed 62m 20s
+Valid Loss: 0.20, IoU: 0.5112
+Optimizer learning rate : 0.0000001
+
+Epoch 69/99
+----------
+Time elapsed 63m 6s
+Train Loss: 0.09, IoU: 0.7090
+Time elapsed 63m 15s
+Valid Loss: 0.20, IoU: 0.5116
+Optimizer learning rate : 0.0000000
+
+Epoch 70/99
+----------
+Time elapsed 64m 1s
+Train Loss: 0.09, IoU: 0.7091
+Time elapsed 64m 10s
+Valid Loss: 0.21, IoU: 0.5023
+Optimizer learning rate : 0.0000000
+
+Epoch 71/99
+----------
+Time elapsed 64m 55s
+Train Loss: 0.09, IoU: 0.7084
+Time elapsed 65m 4s
+Valid Loss: 0.19, IoU: 0.5133
+Optimizer learning rate : 0.0000000
+
+Epoch 72/99
+----------
+Time elapsed 65m 49s
+Train Loss: 0.09, IoU: 0.7068
+Time elapsed 65m 58s
+Valid Loss: 0.21, IoU: 0.5057
+Optimizer learning rate : 0.0000000
+
+Epoch 73/99
+----------
+Time elapsed 66m 43s
+Train Loss: 0.09, IoU: 0.7066
+Time elapsed 66m 52s
+Valid Loss: 0.21, IoU: 0.5060
+Optimizer learning rate : 0.0000000
+
+Epoch 74/99
+----------
+Time elapsed 67m 38s
+Train Loss: 0.09, IoU: 0.7091
+Time elapsed 67m 47s
+Valid Loss: 0.20, IoU: 0.5075
+Optimizer learning rate : 0.0000000
+
+Epoch 75/99
+----------
+Time elapsed 68m 31s
+Train Loss: 0.09, IoU: 0.7095
+Time elapsed 68m 40s
+Valid Loss: 0.20, IoU: 0.5105
+Optimizer learning rate : 0.0000000
+
+Epoch 76/99
+----------
+Time elapsed 69m 25s
+Train Loss: 0.09, IoU: 0.7113
+Time elapsed 69m 35s
+Valid Loss: 0.21, IoU: 0.5045
+Optimizer learning rate : 0.0000000
+
+Epoch 77/99
+----------
+Time elapsed 70m 20s
+Train Loss: 0.09, IoU: 0.7065
+Time elapsed 70m 29s
+Valid Loss: 0.20, IoU: 0.5100
+Optimizer learning rate : 0.0000000
+
+Epoch 78/99
+----------
+Time elapsed 71m 14s
+Train Loss: 0.09, IoU: 0.7072
+Time elapsed 71m 23s
+Valid Loss: 0.20, IoU: 0.5094
+Optimizer learning rate : 0.0000000
+
+Epoch 79/99
+----------
+Time elapsed 72m 9s
+Train Loss: 0.09, IoU: 0.7110
+Time elapsed 72m 18s
+Valid Loss: 0.20, IoU: 0.5088
+Optimizer learning rate : 0.0000000
+
+Epoch 80/99
+----------
+Time elapsed 73m 3s
+Train Loss: 0.09, IoU: 0.7060
+Time elapsed 73m 12s
+Valid Loss: 0.20, IoU: 0.5106
+Optimizer learning rate : 0.0000000
+
+Epoch 81/99
+----------
+Time elapsed 73m 57s
+Train Loss: 0.09, IoU: 0.7071
+Time elapsed 74m 6s
+Valid Loss: 0.20, IoU: 0.5072
+Optimizer learning rate : 0.0000000
+
+Epoch 82/99
+----------
+Time elapsed 74m 51s
+Train Loss: 0.09, IoU: 0.7080
+Time elapsed 75m 0s
+Valid Loss: 0.20, IoU: 0.5096
+Optimizer learning rate : 0.0000000
+
+Epoch 83/99
+----------
+Time elapsed 75m 46s
+Train Loss: 0.09, IoU: 0.7092
+Time elapsed 75m 55s
+Valid Loss: 0.20, IoU: 0.5100
+Optimizer learning rate : 0.0000000
+
+Epoch 84/99
+----------
+Time elapsed 76m 37s
+Train Loss: 0.09, IoU: 0.7112
+Time elapsed 76m 47s
+Valid Loss: 0.21, IoU: 0.5054
+Optimizer learning rate : 0.0000000
+
+Epoch 85/99
+----------
+Time elapsed 77m 32s
+Train Loss: 0.09, IoU: 0.7070
+Time elapsed 77m 41s
+Valid Loss: 0.20, IoU: 0.5082
+Optimizer learning rate : 0.0000000
+
+Epoch 86/99
+----------
+Time elapsed 78m 26s
+Train Loss: 0.09, IoU: 0.7089
+Time elapsed 78m 35s
+Valid Loss: 0.21, IoU: 0.5056
+Optimizer learning rate : 0.0000000
+
+Epoch 87/99
+----------
+Time elapsed 79m 19s
+Train Loss: 0.09, IoU: 0.7075
+Time elapsed 79m 28s
+Valid Loss: 0.20, IoU: 0.5072
+Optimizer learning rate : 0.0000000
+
+Epoch 88/99
+----------
+Time elapsed 80m 13s
+Train Loss: 0.09, IoU: 0.7079
+Time elapsed 80m 22s
+Valid Loss: 0.20, IoU: 0.5079
+Optimizer learning rate : 0.0000000
+
+Epoch 89/99
+----------
+Time elapsed 81m 7s
+Train Loss: 0.09, IoU: 0.7077
+Time elapsed 81m 16s
+Valid Loss: 0.20, IoU: 0.5108
+Optimizer learning rate : 0.0000000
+
+Epoch 90/99
+----------
+Time elapsed 82m 2s
+Train Loss: 0.09, IoU: 0.7101
+Time elapsed 82m 11s
+Valid Loss: 0.20, IoU: 0.5074
+Optimizer learning rate : 0.0000000
+
+Epoch 91/99
+----------
+Time elapsed 82m 56s
+Train Loss: 0.09, IoU: 0.7079
+Time elapsed 83m 5s
+Valid Loss: 0.20, IoU: 0.5121
+Optimizer learning rate : 0.0000000
+
+Epoch 92/99
+----------
+Time elapsed 83m 50s
+Train Loss: 0.09, IoU: 0.7082
+Time elapsed 83m 59s
+Valid Loss: 0.20, IoU: 0.5087
+Optimizer learning rate : 0.0000000
+
+Epoch 93/99
+----------
+Time elapsed 84m 43s
+Train Loss: 0.09, IoU: 0.7071
+Time elapsed 84m 53s
+Valid Loss: 0.20, IoU: 0.5106
+Optimizer learning rate : 0.0000000
+
+Epoch 94/99
+----------
+Time elapsed 85m 38s
+Train Loss: 0.09, IoU: 0.7105
+Time elapsed 85m 47s
+Valid Loss: 0.20, IoU: 0.5083
+Optimizer learning rate : 0.0000000
+
+Epoch 95/99
+----------
+Time elapsed 86m 32s
+Train Loss: 0.09, IoU: 0.7064
+Time elapsed 86m 41s
+Valid Loss: 0.21, IoU: 0.5058
+Optimizer learning rate : 0.0000000
+
+Epoch 96/99
+----------
+Time elapsed 87m 26s
+Train Loss: 0.09, IoU: 0.7062
+Time elapsed 87m 35s
+Valid Loss: 0.20, IoU: 0.5080
+Optimizer learning rate : 0.0000000
+
+Epoch 97/99
+----------
+Time elapsed 88m 19s
+Train Loss: 0.09, IoU: 0.7071
+Time elapsed 88m 28s
+Valid Loss: 0.20, IoU: 0.5108
+Optimizer learning rate : 0.0000000
+
+Epoch 98/99
+----------
+Time elapsed 89m 13s
+Train Loss: 0.09, IoU: 0.7081
+Time elapsed 89m 22s
+Valid Loss: 0.20, IoU: 0.5079
+Optimizer learning rate : 0.0000000
+
+Epoch 99/99
+----------
+Time elapsed 90m 7s
+Train Loss: 0.09, IoU: 0.7113
+Time elapsed 90m 17s
+Valid Loss: 0.21, IoU: 0.5017
+Optimizer learning rate : 0.0000000
+
+Training complete in 90m 17s
+Best val IoU: 0.528464
